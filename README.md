@@ -26,6 +26,7 @@
   - [GPU 16GB 2장으로 Qwen4 35B A3B 서빙하기](https://github.com/ejoongseok/blog/blob/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/GPU%2016GB%202%EC%9E%A5%EC%9C%BC%EB%A1%9C%20Qwen4%2035B%20A3B%20%EC%84%9C%EB%B9%99%ED%95%98%EA%B8%B0.md)
   - [업무 서비스에 AI 비서 연동하기](https://github.com/ejoongseok/blog/blob/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/%EC%97%85%EB%AC%B4%20%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90%20AI%20%EB%B9%84%EC%84%9C%20%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0.md)
   - [Orca로 Slack 업무 AI 봇 만들기](https://github.com/ejoongseok/blog/blob/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/Orca%EB%A1%9C%20Slack%20%EC%97%85%EB%AC%B4%20AI%20%EB%B4%87%20%EB%A7%8C%EB%93%A4%EA%B8%B0.md)
+  - [2026 회고: 나는 FDE였나](https://github.com/ejoongseok/blog/blob/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/2026%20%ED%9A%8C%EA%B3%A0%3A%20%EB%82%98%EB%8A%94%20FDE%EC%98%80%EB%82%98.md)
 - [기술](https://github.com/ejoongseok/blog/tree/main/%EA%B8%B0%EC%88%A0)
   - [시스템 개발 및 연동 시 고려해야 할 사항](https://github.com/ejoongseok/blog/blob/main/%EA%B8%B0%EC%88%A0/%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%97%B0%EB%8F%99%20%EC%8B%9C%20%EA%B3%A0%EB%A0%A4%ED%95%B4%EC%95%BC%20%ED%95%A0%20%EC%82%AC%ED%95%AD.md)
   - [테이블 모델링 시 SRP 고려하기](https://github.com/ejoongseok/blog/blob/main/%EA%B8%B0%EC%88%A0/%ED%85%8C%EC%9D%B4%EB%B8%94%20%EB%AA%A8%EB%8D%B8%EB%A7%81%20%EC%8B%9C%20SRP%20%EA%B3%A0%EB%A0%A4%ED%95%98%EA%B8%B0.md)

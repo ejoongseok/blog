@@ -1,5 +1,8 @@
 # 블로그
 
+> **새 블로그로 이전했습니다: [ejoongseok.dev](https://ejoongseok.dev)**  
+> 이 저장소는 기존 글 아카이브로 남겨 둡니다. 새 글과 개정은 [ejoongseok.dev](https://ejoongseok.dev)에서 확인하실 수 있습니다.
+
 ## 컨텐츠
 - [개발일지](https://github.com/ejoongseok/blog/tree/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
   - [1.대량 상품 출고 데이터 처리](https://github.com/ejoongseok/blog/blob/main/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80/1.%EB%8C%80%EB%9F%89%20%EC%83%81%ED%92%88%20%EC%B6%9C%EA%B3%A0%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%B2%98%EB%A6%AC.md)
